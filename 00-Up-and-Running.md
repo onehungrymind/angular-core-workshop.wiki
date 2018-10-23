@@ -58,7 +58,7 @@ ng build
 
 ## Important!
 
-1. Copy server folder
+1. Copy `server` folder into workspace root from `RESOURCES`
 
 2. Install server dependencies
 ```
@@ -67,9 +67,9 @@ npm i --save-dev concurrently json-server jsonwebtoken`
 
 3. Update package.json
 ```
-"start": "concurrently \"npm run server\" \"ng serve\" \"npm run server:auth\"",
+"server:all": "concurrently \"npm run server\" \"ng serve\" \"npm run server:auth\"",
 "server:auth": "node server/server.js",
 ```
 
-4. Copy app/styles.scss
-5. Copy app/assets/
+4. Copy `styles.scss` from `RESOURCES` into `app/dashboard/src`
+5. Copy `assets` from `RESOURCES` into `app/dashboard/src`
