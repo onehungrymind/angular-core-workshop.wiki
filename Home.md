@@ -414,3 +414,12 @@ groupBy(collection, property) {
   </mat-card-content>
 </mat-card>
 ```
+
+## Project Details Snippet
+
+```html
+<mat-form-field class="full-width">
+   <input matInput placeholder="Title" [(ngModel)]="selectedProject.title" type="text" name="title">
+</mat-form-field>
+
+```
