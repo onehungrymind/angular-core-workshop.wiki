@@ -2,34 +2,16 @@
 ### Create the workspace
 
 ```
-create-nx-workspace angular-core-workshop
+create-nx-workspace angular-core-workshop --npmScope=workshop
 ```
 
-### Update nx.json
+### Follow the prompts
 ```
-{
-  "npmScope": "workshop",
-  "implicitDependencies": {
-    "angular.json": "*",
-    "package.json": "*",
-    "tsconfig.json": "*",
-    "tslint.json": "*",
-    "nx.json": "*"
-  },
-  "projects": {
-  }
-}
-```
+What to create in the new workspace angular
 
-### Set default styles preprocessor
-```
-ng config schematics.@nrwl/schematics:component.styleext scss
-```
+Application name dashboard
 
-### Create the dashboard app
-
-```
-ng g app dashboard --routing -p=app --style=scss
+Default stylesheet format SASS(.scss)
 ```
 
 ### Add Angular Material
@@ -58,9 +40,7 @@ ng build
 
 ## Important!
 
-1. Copy `server` folder into workspace root from `RESOURCES`
-
-2. Install server dependencies
+1. Install server dependencies
 ```
 npm i --save-dev concurrently json-server jsonwebtoken`
 ```
