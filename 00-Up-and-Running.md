@@ -9,7 +9,7 @@ create-nx-workspace angular-core-workshop --npmScope=workshop
 
 `What to create in the new workspace` angular
 
-`Application name dashboard`
+`Application name` dashboard
 
 `Default stylesheet format` SASS(.scss)
 
