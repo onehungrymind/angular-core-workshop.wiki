@@ -2,22 +2,36 @@
 ### Create the workspace
 
 ```
-create-nx-workspace angular-core-workshop --npmScope=workshop
+create-nx-workspace angular-core-workshop --preset=empty --cli=angular --npmScope=workshop
 ```
+### Add Nrwl Angular Schematics
 
-### Follow the prompts
+```
+ng add @nrwl/angular
+```
+### Generate the application
 
-`What to create in the new workspace` angular
+```
+ng generate @nrwl/angular:application dashboard
+```
+Follow the prompts:
 
-`Application name` dashboard
+`Which stylesheet format would you like to use?` SASS(.scss)
 
-`Default stylesheet format` SASS(.scss)
+`Would you like to configure routing for this application?` y
 
 ### Add Angular Material
 
 ```
 ng add @angular/material
 ```
+Follow the prompts:
+
+`Choose a prebuilt theme name, or "custom" for a custom theme:` Deep Purple/Amber 
+
+`Set up HammerJS for gesture recognition?` Yes 
+
+`Set up browser animations for Angular Material?` Yes 
 
 ### Running the app
 
@@ -44,11 +58,11 @@ ng build
 npm i --save-dev concurrently json-server jsonwebtoken`
 ```
 
-3. Update package.json
+2. Update package.json
 ```
 "server:all": "concurrently \"npm run server\" \"ng serve\" \"npm run server:auth\"",
 "server:auth": "node server/server.js",
 ```
 
-4. Copy `styles.scss` from `RESOURCES` into `app/dashboard/src`
-5. Copy `assets` from `RESOURCES` into `app/dashboard/src`
+3. Copy `styles.scss` from `RESOURCES` into `app/dashboard/src`
+4. Copy `assets` from `RESOURCES` into `app/dashboard/src`
